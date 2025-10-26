@@ -1,0 +1,248 @@
+.home-page {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1500&q=80') no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    position: relative;
+}
+
+.overlay {
+    background: rgba(0, 0, 0, 0.55);
+    padding: 60px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    max-width: 600px;
+}
+
+.overlay h1 {
+    font-size: 2.4em;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.overlay p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: linear-gradient(90deg, #38ef7d, #11998e);
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.btn:hover {
+    background: white;
+    color: #11998e;
+    transform: translateY(-3px);
+}
+
+Body {
+    Font-family: ‘Poppins’, sans-serif;
+    Background: linear-gradient(135deg, #a8edea, #fed6e3);
+    Margin: 0;
+    Color: #033d34;
+    Display: flex;
+    Flex-direction: column;
+    Min-height: 100vh;
+}
+
+Header {
+    Background: linear-gradient(90deg, #11998e, #38ef7d);
+    Color: white;
+    Text-align: center;
+    Padding: 15px;
+    Box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    Position: relative;
+}
+
+Header h1 {
+    Margin: 10px 0;
+    Font-size: 1.6em;
+}
+
+
+Nav {
+    Display: flex;
+    Justify-content: center;
+    Flex-wrap: wrap;
+    Gap: 10px;
+    Transition: max-height 0.4s ease;
+}
+
+Nav a {
+    Color: white;
+    Text-decoration: none;
+    Font-weight: 600;
+    Padding: 8px 15px;
+    Border-radius: 20px;
+    Transition: 0.3s;
+}
+
+Nav a:hover,
+Nav a.active {
+    Background: white;
+    Color: #11998e;
+    Box-shadow: 0 3px 8px rgba(255, 255, 255, 0.6);
+}
+
+.menu-icon {
+    Display: none;
+    Font-size: 26px;
+    Cursor: pointer;
+    Position: absolute;
+    Top: 18px;
+    Right: 20px;
+}
+
+#menu-toggle {
+    Display: none;
+}
+
+@media (max-width: 768px) {
+    Nav {
+        Flex-direction: column;
+        Max-height: 0;
+        Overflow: hidden;
+    }
+
+    #menu-toggle:checked+.menu-icon+nav {
+        Max-height: 300px;
+        Margin-top: 10px;
+    }
+
+    .menu-icon {
+        Display: block;
+    }
+}
+
+
+Main {
+    Flex: 1;
+    Display: flex;
+    Justify-content: center;
+    Align-items: center;
+    Padding: 40px 20px;
+}
+
+.card {
+    Background: white;
+    Border-radius: 20px;
+    Box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    Padding: 40px;
+    Max-width: 800px;
+    Text-align: center;
+    Transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    Transform: translateY(-8px);
+    Box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+H2 {
+    Color: #0f766e;
+    Font-size: 1.8em;
+    Margin-bottom: 15px;
+}
+
+P {
+    Line-height: 1.7;
+    Font-size: 1.1em;
+    Margin: 10px 0;
+}
+
+
+Ul {
+    List-style-type: none;
+    Padding: 0;
+    Margin-top: 15px;
+}
+
+Ul li {
+    Background: linear-gradient(90deg, #d4fc79, #96e6a1);
+    Margin: 8px 0;
+    Padding: 10px;
+    Border-radius: 10px;
+    Font-weight: 500;
+}
+
+
+.team {
+    Display: flex;
+    Flex-wrap: wrap;
+    Justify-content: center;
+    Gap: 20px;
+    Margin-top: 20px;
+}
+
+.member {
+    Background: linear-gradient(145deg, #ffffff, #e6f7ee);
+    Border-radius: 15px;
+    Padding: 15px;
+    Width: 200px;
+    Box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    Transition: transform 0.3s ease;
+}
+
+.member:hover {
+    Transform: scale(1.05);
+}
+
+
+A[href^=”mailto”],
+A[href^=”tel”] {
+    Color: #0f766e;
+    Text-decoration: none;
+    Font-weight: 600;
+}
+
+A[href^=”mailto”]:hover,
+A[href^=”tel”]:hover {
+    Text-decoration: underline;
+}
+
+
+Footer {
+    Background: linear-gradient(90deg, #11998e, #38ef7d);
+    Color: white;
+    Text-align: center;
+    Padding: 15px;
+    Font-size: 0.9em;
+    Letter-spacing: 0.5px;
+    Box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+@media (max-width: 600px) {
+    Header h1 {
+        Font-size: 1.3em;
+    }
+
+    .card {
+        Padding: 25px;
+    }
+
+    H2 {
+        Font-size: 1.5em;
+    }
+
+    P,
+    li {
+        Font-size: 1em;
+    }
+
+    .member {
+        Width: 90%;
+    }
+}
